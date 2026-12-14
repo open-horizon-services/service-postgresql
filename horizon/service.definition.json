@@ -36,7 +36,7 @@
                 "privileged": false,
                 "ports": [{"HostPort":"5432:5432"}],
                 "binds":["/db-data/:/var/lib/postgresql/data/:rw"],
-                "secrets": {"secret_user":{},"secret_password":{},"secret_db":{}}
+                "secrets": {"secret_user":{"format":"value_only"},"secret_password":{"format":"value_only"},"secret_db":{"format":"value_only"}}
             }
         }
     }
